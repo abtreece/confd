@@ -338,7 +338,7 @@ github.com/hashicorp/serf/coordinate
 # github.com/hashicorp/vault/api v1.23.0
 ## explicit; go 1.24.0
 github.com/hashicorp/vault/api
-# github.com/klauspost/compress v1.20.1
+# github.com/klauspost/compress v1.20.2
 ## explicit; go 1.25
 github.com/klauspost/compress
 github.com/klauspost/compress/fse
